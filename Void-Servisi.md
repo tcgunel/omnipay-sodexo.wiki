@@ -24,7 +24,7 @@ $void_payment
     ->setRrn($rrn); // Purchase servisinden dönen rrn.
 
 /** @var \Omnipay\Sodexo\Message\PurchaseResponse $void_payment_response */
-$void_payment_response = $voidPayment->send();
+$void_payment_response = $void_payment->send();
 
 /** @var \Omnipay\Sodexo\Models\PurchaseResponseModel $void_payment_response_data */
 $void_payment_response_data = $void_payment_response->getData();
