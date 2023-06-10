@@ -20,7 +20,7 @@ $purchase
     ->setAmount('10.12') // Tutar.
     ->setExternalRrn('order_id_1') // Kendi sisteminizde siparişe verdiğiniz id.
     ->setExternalInfo('TST-SUBE-ADI') // Siparişe ait ek bilgi. Opsiyonel.
-    ->setGsm(5545510009);
+    ->setGsm(5554443322);
 
 /** @var \Omnipay\Sodexo\Message\PurchaseResponse $purchase_response */
 $purchase_response = $purchase->send();
